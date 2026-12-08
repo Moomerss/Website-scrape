@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.pocketepub",
+  "appName": "Pocket EPUB",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
